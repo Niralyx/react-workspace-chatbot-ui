@@ -1,0 +1,218 @@
+{
+  "previousChats": [
+    {
+      "id": "chat-1",
+      "title": "Generate a quarterly sales report for Acme Corp",
+      "updatedAt": "2 hours ago",
+      "scope": "sales",
+      "accentColor": "text-violet-500",
+      "messages": [
+        {
+          "id": "m1",
+          "role": "user",
+          "content": "Generate a quarterly sales report for Acme Corp",
+          "timestamp": "10:15 AM"
+        },
+        {
+          "id": "m2",
+          "role": "assistant",
+          "content": "Here is the Q3 2026 sales summary for Acme Corp:\n\n• Total Contract Value: $148,500 (+18% QoQ)\n• Active Licenses: 165 Enterprise seats (94% weekly utilization)\n• Open Expansion Quote: +40 seats ($14,400 ARR), awaiting procurement sign-off\n• Next Milestone: Onboarding kickoff scheduled for Tue, Oct 27 at 9:30 AM\n\nRecommended next step: Follow up with David Park on the 40-seat addendum before month-end close.",
+          "timestamp": "10:15 AM",
+          "modelLabel": "Model Fusion"
+        }
+      ]
+    },
+    {
+      "id": "chat-2",
+      "title": "Analyze customer feedback trends for Q2",
+      "updatedAt": "Yesterday",
+      "scope": "docs",
+      "accentColor": "text-sky-500",
+      "messages": [
+        {
+          "id": "m3",
+          "role": "user",
+          "content": "Analyze customer feedback trends for Q2",
+          "timestamp": "Yesterday · 4:10 PM"
+        },
+        {
+          "id": "m4",
+          "role": "assistant",
+          "content": "Top customer feedback themes across 142 Q2 survey responses:\n\n1. Speed & UI Polish (42% positive): Teams praised the faster workspace search and calendar sync.\n2. Billing Clarity (19% requests): Finance leads requested consolidated multi-seat invoice exports.\n3. Onboarding Playbooks (14% requests): New accounts asked for self-serve role templates.\n\nOverall CSAT rose from 4.4 to 4.7 out of 5.0.",
+          "timestamp": "Yesterday · 4:10 PM",
+          "modelLabel": "Model Fusion"
+        }
+      ]
+    },
+    {
+      "id": "chat-3",
+      "title": "Create follow up reminders for overdue invoices",
+      "updatedAt": "Oct 24",
+      "scope": "finance",
+      "accentColor": "text-amber-500",
+      "messages": [
+        {
+          "id": "m5",
+          "role": "user",
+          "content": "Create follow up reminders for overdue invoices",
+          "timestamp": "Oct 24 · 2:20 PM"
+        },
+        {
+          "id": "m6",
+          "role": "assistant",
+          "content": "Found 3 overdue invoices requiring follow-up:\n\n• INV-2041 — Horizon Media ($6,400 · 9 days overdue)\n• INV-2038 — Vertex Digital ($3,250 · 6 days overdue)\n• INV-2034 — Northwind Labs ($1,900 · 3 days overdue)\n\nDrafted polite payment reminders for each billing contact and queued follow-up tasks for tomorrow at 9:00 AM.",
+          "timestamp": "Oct 24 · 2:20 PM",
+          "modelLabel": "Model Fusion"
+        }
+      ]
+    },
+    {
+      "id": "chat-4",
+      "title": "Identify top 5 leads from last month's campaign",
+      "updatedAt": "Oct 22",
+      "scope": "sales",
+      "accentColor": "text-pink-500",
+      "messages": [
+        {
+          "id": "m7",
+          "role": "user",
+          "content": "Identify top 5 leads from last month's campaign",
+          "timestamp": "Oct 22 · 11:05 AM"
+        },
+        {
+          "id": "m8",
+          "role": "assistant",
+          "content": "Top 5 qualified leads from September's Enterprise Launch campaign:\n\n1. Quantum Innovations — Score 94 · Requested 200-seat quote\n2. Pinnacle Software — Score 91 · Contract extension active\n3. Vistula Software — Score 88 · Security review booked\n4. Dynamo Systems — Score 85 · Multi-team pilot\n5. Global Dynamics Corp — Score 82 · Executive intro completed",
+          "timestamp": "Oct 22 · 11:05 AM",
+          "modelLabel": "Model Fusion"
+        }
+      ]
+    },
+    {
+      "id": "chat-5",
+      "title": "Draft renewal proposal summary for Pinnacle Software",
+      "updatedAt": "Oct 19",
+      "scope": "sales",
+      "accentColor": "text-emerald-500",
+      "messages": [
+        {
+          "id": "m9",
+          "role": "user",
+          "content": "Draft renewal proposal summary for Pinnacle Software",
+          "timestamp": "Oct 19 · 3:40 PM"
+        },
+        {
+          "id": "m10",
+          "role": "assistant",
+          "content": "Prepared a 24-month renewal brief for Pinnacle Software featuring a 12% volume discount, dedicated SLA coverage, and quarterly executive reviews.",
+          "timestamp": "Oct 19 · 3:40 PM",
+          "modelLabel": "Model Fusion"
+        }
+      ]
+    },
+    {
+      "id": "chat-6",
+      "title": "Summarize open helpdesk escalations this week",
+      "updatedAt": "Oct 17",
+      "scope": "docs",
+      "accentColor": "text-indigo-500",
+      "messages": [
+        {
+          "id": "m11",
+          "role": "user",
+          "content": "Summarize open helpdesk escalations this week",
+          "timestamp": "Oct 17 · 9:50 AM"
+        },
+        {
+          "id": "m12",
+          "role": "assistant",
+          "content": "There are 2 open priority escalations: webhook retry latency for Dynamo Systems (fix in staging) and SSO metadata refresh for Vistula Software.",
+          "timestamp": "Oct 17 · 9:50 AM",
+          "modelLabel": "Model Fusion"
+        }
+      ]
+    }
+  ],
+  "suggestedApps": [
+    {
+      "id": "app-stripe",
+      "name": "Stripe Billing",
+      "category": "Finance",
+      "description": "Query invoices, MRR, and failed charges",
+      "samplePrompt": "Create an invoice for 40 extra seats at $30, due in 30 days",
+      "badgeBg": "bg-[#eef2ff]",
+      "badgeText": "text-[#4f46e5]",
+      "initials": "ST"
+    },
+    {
+      "id": "app-hubspot",
+      "name": "HubSpot CRM",
+      "category": "Sales",
+      "description": "Pull pipeline stages, deals, and lead scores",
+      "samplePrompt": "Summarize open enterprise deals closing before November 15",
+      "badgeBg": "bg-[#fff7ed]",
+      "badgeText": "text-[#ea580c]",
+      "initials": "HS"
+    },
+    {
+      "id": "app-slack",
+      "name": "Slack",
+      "category": "Messaging",
+      "description": "Draft updates and summarize channel threads",
+      "samplePrompt": "Draft a concise weekly update for #customer-success",
+      "badgeBg": "bg-[#fdf2f8]",
+      "badgeText": "text-[#db2777]",
+      "initials": "SL"
+    },
+    {
+      "id": "app-gcal",
+      "name": "Google Calendar",
+      "category": "Scheduling",
+      "description": "Check availability and summarize meetings",
+      "samplePrompt": "List my customer meetings scheduled for this week",
+      "badgeBg": "bg-[#eff6ff]",
+      "badgeText": "text-[#2563eb]",
+      "initials": "GC"
+    },
+    {
+      "id": "app-notion",
+      "name": "Notion Docs",
+      "category": "Knowledge",
+      "description": "Search playbooks, specs, and meeting notes",
+      "samplePrompt": "Summarize our enterprise onboarding checklist from Notion",
+      "badgeBg": "bg-[#f4f4f5]",
+      "badgeText": "text-[#27272a]",
+      "initials": "NT"
+    },
+    {
+      "id": "app-gmail",
+      "name": "Gmail",
+      "category": "Email",
+      "description": "Draft customer replies and summarize threads",
+      "samplePrompt": "Draft a renewal follow-up email to Quantum Innovations",
+      "badgeBg": "bg-[#fef2f2]",
+      "badgeText": "text-[#dc2626]",
+      "initials": "GM"
+    }
+  ],
+  "memories": [
+    {
+      "id": "mem-1",
+      "title": "Workspace currency & billing default",
+      "detail": "Default invoices to USD with Net-30 payment terms unless specified.",
+      "enabled": true
+    },
+    {
+      "id": "mem-2",
+      "title": "Preferred summary style",
+      "detail": "Keep executive summaries concise with bullet points and clear next steps.",
+      "enabled": true
+    },
+    {
+      "id": "mem-3",
+      "title": "Primary account focus",
+      "detail": "Prioritize Enterprise accounts: Quantum Innovations, Acme Corp, and Pinnacle Software.",
+      "enabled": true
+    }
+  ]
+}
